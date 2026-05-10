@@ -1,0 +1,20 @@
+[
+  {
+    "page_id": "web-policy",
+    "url": "https://example.com/docs/web-policy",
+    "title": "Web Policy",
+    "body": "A RAG ingestion pipeline should record allowed domains, denied URL classes, crawl depth, storage rules, and review notes. A local fixture keeps the default path safe while still testing URL policy decisions."
+  },
+  {
+    "page_id": "chunk-metadata",
+    "url": "https://example.com/docs/chunk-metadata",
+    "title": "Chunk Metadata",
+    "body": "Each chunk should keep source URL, title, ordinal, token estimate, chunker version, and source type. Metadata helps retrieval debugging and makes regenerated chunks easier to compare."
+  },
+  {
+    "page_id": "cost-report",
+    "url": "https://example.com/docs/cost-report",
+    "title": "Cost Report",
+    "body": "Ingestion cost estimates should separate page cost from chunk cost. Teams can review page count, chunk count, total token estimate, and estimated total cost before scaling."
+  }
+]

@@ -1,0 +1,27 @@
+{
+  "passed_count": 3,
+  "query_count": 3,
+  "results": [
+    {
+      "passed": true,
+      "query": "url policy denied allowed domains",
+      "query_id": "web policy",
+      "score": 5,
+      "top_chunk_id": "web-policy-1"
+    },
+    {
+      "passed": true,
+      "query": "chunk metadata source version token",
+      "query_id": "chunk metadata",
+      "score": 5,
+      "top_chunk_id": "chunk-metadata-1"
+    },
+    {
+      "passed": true,
+      "query": "cost page chunk estimate",
+      "query_id": "cost report",
+      "score": 4,
+      "top_chunk_id": "cost-report-1"
+    }
+  ]
+}
