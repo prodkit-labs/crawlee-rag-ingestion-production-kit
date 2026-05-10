@@ -22,6 +22,14 @@ def create_app() -> Any:
     def healthz() -> dict[str, str]:
         return {"status": "ok"}
 
+    @app.get("/pages")
+    def pages() -> dict[str, list[dict[str, str]]]:
+        return {"pages": [page.__dict__ for page in load_pages()]}
+
+    @app.get("/chunks")
+    def chunks() -> dict[str, list[dict[str, object]]]:
+        return {"chunks": [chunk.as_dict() for chunk in chunk_pages(load_pages())]}
+
     @app.get("/reports")
     def reports() -> dict[str, object]:
         pages = load_pages()

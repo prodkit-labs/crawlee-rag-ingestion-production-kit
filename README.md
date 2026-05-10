@@ -45,6 +45,13 @@ Read reports:
 curl -s http://127.0.0.1:8000/reports
 ```
 
+Inspect pages and chunks:
+
+```bash
+curl -s http://127.0.0.1:8000/pages
+curl -s http://127.0.0.1:8000/chunks
+```
+
 Generate fixtures:
 
 ```bash
